@@ -13,3 +13,11 @@ I build AI systems that act in the real world, and the guardrails that keep them
 - Based in London
 
 More about me and what I'm working on at **[rayaan2003.github.io](https://rayaan2003.github.io/)**
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rayaan2003/rayaan2003/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rayaan2003/rayaan2003/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/rayaan2003/rayaan2003/output/github-snake.svg" width="100%" />
+</picture>
