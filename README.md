@@ -8,7 +8,8 @@
 
 I build AI systems that act in the real world, and the guardrails that keep them honest. Currently shipping at **Doris Labs**.
 
-- Built [Bastion](https://github.com/rayaan2003/bastion), runtime policy enforcement for AI agent tool calls
-- Master's in AI, dissertation on hybrid SSM-attention networks
-- Engineering degree in Electronic Systems
+- Contributing to and shipping open source, like [Bastion](https://github.com/rayaan2003/bastion)
+- Studied Electronics Engineering, then a Master's in AI
 - Based in London
+
+More about me and what I'm working on at **[rayaan2003.github.io](https://rayaan2003.github.io/)**
