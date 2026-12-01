@@ -6,13 +6,14 @@
 
 ### About
 
-I build AI systems that act in the real world, and the guardrails that keep them honest. Currently shipping at **Doris Labs**.
+I build AI systems that act in the real world, and the guardrails that keep them honest. Currently at **Doris Labs**, building AI for go-to-market and sales teams.
 
-- Contributing to and shipping open source [Bastion](https://github.com/rayaan2003/bastion)
+- Contributing to and shipping open source, like [Bastion](https://github.com/rayaan2003/bastion)
 - Studied Electronics Engineering, then a Master's in AI
+- Into new tools, agents, maths and physics
 - Based in London
 
-More about me and what I'm working on at **[rayaan2003.github.io](https://rayaan2003.github.io/)**
+More about me and what I'm working on at **[rayaan2003.github.io](https://rayaan2003.github.io/)**. Always up for a coffee chat, so reach out anytime.
 
 <br/>
 
