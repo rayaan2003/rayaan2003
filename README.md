@@ -8,7 +8,7 @@
 
 I build AI systems that act in the real world, and the guardrails that keep them honest. Currently at **Doris Labs**, building AI for go-to-market and sales teams.
 
-- Contributing to and shipping open source, like [Bastion](https://github.com/rayaan2003/bastion)
+- Contributing to and shipping open source, like [Yoake](https://github.com/rayaan2003/yoake)
 - Studied Electronics Engineering, then a Master's in AI
 - Into new tools, agents, maths and physics
 - Based in London
